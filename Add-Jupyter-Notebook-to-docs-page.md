@@ -1,7 +1,7 @@
 # Jupyter in CSAI Docs
 
 1. If your notebook exists in the cloud, download it.
-2. Open the [Github Gist]() page. Gists allow you to host small pieces of example code with your Github account.
+2. Open the [Github Gist](https://gist.github.com) page. Gists allow you to host small pieces of example code with your Github account.
 3. Drag and drop your notebook onto the Gist page. This will turn the notebook into an accessible gist.
 4. Grab the reference to your gist. All we need is the portion of the link with your username and gist id:
 ```
